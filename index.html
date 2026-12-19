@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#176b45">
+  <meta name="description" content="Fresh Basket brings fresh fruits and vegetables to your doorstep. Create your own shopping list and order for next-morning delivery.">
+  <title>Fresh Basket | Freshness at Your Doorstep</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="#home" aria-label="Fresh Basket home">
+        <span class="brand-mark">✳</span>
+        <span>fresh<span class="brand-light">basket</span><small>FRESHNESS AT YOUR DOORSTEP</small></span>
+      </a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+      <nav id="mainNav">
+        <a href="#how-it-works">How it works</a>
+        <a href="#build-order">Create your list</a>
+        <a href="#contact">Contact</a>
+        <a class="nav-cta" href="#build-order">Order now <span>↗</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="eyebrow"><span class="eyebrow-dot"></span> YOUR DAILY FRESHNESS PARTNER</div>
+          <h1>Fresh from the mandi.<br><em>Right to your home.</em></h1>
+          <p class="hero-text">Your home, your list, your choice. Pick the fruits and vegetables you need, send us your order, and wake up to fresh goodness.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#build-order">Create your shopping list <span>→</span></a>
+            <a class="text-link" href="#how-it-works">See how it works <span>↓</span></a>
+          </div>
+          <div class="hero-points">
+            <span><b>✓</b> Choose what you need</span>
+            <span><b>✓</b> Convenient home delivery</span>
+          </div>
+        </div>
+        <div class="hero-art">
+          <div class="art-orbit orbit-one"></div><div class="art-orbit orbit-two"></div>
+          <div class="produce-card">
+            <div class="produce-label">FRESH PICKS, EVERY DAY</div>
+            <div class="produce-emoji">🥬 🍅 🥕</div>
+            <div class="produce-emoji second-row">🍎 🍌 🥑</div>
+            <div class="produce-caption">A little freshness<br>goes a long way.</div>
+          </div>
+          <div class="floating-note note-top"><span>🌱</span> Fresh choices</div>
+          <div class="floating-note note-bottom"><span>🏡</span> Delivered to your door</div>
+          <span class="sparkle sparkle-one">✳</span><span class="sparkle sparkle-two">✦</span>
+        </div>
+      </div>
+      <div class="hero-bottom"><div class="container hero-bottom-inner"><span>GOOD MORNING STARTS WITH FRESH</span><span>FRUITS · VEGETABLES · YOUR CHOICE</span></div></div>
+    </section>
+
+    <section class="benefits section-pad">
+      <div class="container benefits-grid">
+        <article><span class="benefit-icon">🧺</span><div><h3>Your list, your way</h3><p>Choose exactly what your home needs.</p></div></article>
+        <article><span class="benefit-icon">🌿</span><div><h3>Fresh selections</h3><p>We source produce for your order.</p></div></article>
+        <article><span class="benefit-icon">🚪</span><div><h3>At your doorstep</h3><p>Enjoy convenient morning delivery.</p></div></article>
+      </div>
+    </section>
+
+    <section class="how-section section-pad" id="how-it-works">
+      <div class="container">
+        <div class="section-heading centered">
+          <div class="eyebrow">SIMPLE, JUST LIKE THAT</div>
+          <h2>Freshness in <em>three steps.</em></h2>
+          <p>Skip the trip to the mandi. Your morning essentials are just a few taps away.</p>
+        </div>
+        <div class="steps-grid">
+          <article class="step-card"><div class="step-number">01</div><div class="step-icon">📝</div><h3>Make your list</h3><p>Add the fruits and vegetables you want, along with the quantities.</p></article>
+          <article class="step-card"><div class="step-number">02</div><div class="step-icon">💬</div><h3>Send your order</h3><p>Choose WhatsApp or email. We'll receive your shopping list and details.</p></article>
+          <article class="step-card"><div class="step-number">03</div><div class="step-icon">🌅</div><h3>Receive it fresh</h3><p>We prepare your order for convenient next-morning delivery.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="order-section section-pad" id="build-order">
+      <div class="container order-layout">
+        <div class="order-intro">
+          <div class="eyebrow">LET'S FILL YOUR BASKET</div>
+          <h2>What would you like <em>tomorrow?</em></h2>
+          <p>There are no fixed bundles. Add only what you need, in the quantities you prefer. You can also request items that aren't listed.</p>
+          <div class="delivery-note"><span>🌞</span><div><strong>Next-morning delivery</strong><small>Our planned delivery window is 7:30 AM – 8:00 AM.</small></div></div>
+          <div class="order-note"><span>🕘</span><div><strong>Order timing</strong><small>Send your order between 9:00 AM and 12:00 midnight.</small></div></div>
+        </div>
+
+        <div class="order-panel">
+          <div class="panel-heading"><div><span class="panel-kicker">YOUR BASKET</span><h3>Build your shopping list</h3></div><span class="basket-icon">🧺</span></div>
+          <div class="category-tabs" role="tablist" aria-label="Product categories">
+            <button class="category-tab active" data-category="vegetables" type="button">🥦 Vegetables</button>
+            <button class="category-tab" data-category="fruits" type="button">🍎 Fruits</button>
+          </div>
+          <div class="product-grid" id="productGrid"></div>
+          <div class="custom-item">
+            <label for="customProduct">Looking for something else?</label>
+            <div class="custom-row"><input id="customProduct" type="text" placeholder="Enter any other fruit or vegetable"><button id="addCustom" type="button" class="button button-outline">Add item</button></div>
+          </div>
+          <div class="selected-list">
+            <div class="selected-heading"><h4>Your selected items</h4><span id="itemCount">0 items</span></div>
+            <div id="selectedItems" class="empty-list">Your list is empty. Add items above to get started.</div>
+          </div>
+          <div class="customer-fields">
+            <h4>Delivery details</h4>
+            <div class="field-grid">
+              <label>Your name<input id="customerName" type="text" placeholder="Full name" autocomplete="name" required></label>
+              <label>Mobile number<input id="customerPhone" type="tel" placeholder="10-digit mobile number" autocomplete="tel" required></label>
+            </div>
+            <label>Society / Apartment / Locality<input id="customerSociety" type="text" placeholder="Society or locality" required></label>
+            <label>Full delivery address<textarea id="customerAddress" rows="2" placeholder="Building, flat / house number, landmark" required></textarea></label>
+            <label>Delivery instructions <span class="optional">(optional)</span><input id="deliveryNotes" type="text" placeholder="Any special instructions"></label>
+          </div>
+          <div class="send-actions">
+            <button class="button whatsapp-button" id="whatsappOrder" type="button"><span>◉</span> Send order on WhatsApp</button>
+            <button class="button email-button" id="emailOrder" type="button"><span>✉</span> Send order via Email</button>
+          </div>
+          <p class="privacy-note">Your order details will be included in the message or email you send. Please review them before sending.</p>
+          <div id="formMessage" class="form-message" role="status" aria-live="polite"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="closing-cta">
+      <div class="container closing-inner"><div><div class="eyebrow">A FRESHER MORNING AWAITS</div><h2>Your home deserves a <em>fresh start.</em></h2></div><a class="button button-light" href="#build-order">Make your list <span>→</span></a></div>
+    </section>
+  </main>
+
+  <footer id="contact">
+    <div class="container footer-grid">
+      <div><a class="brand footer-brand" href="#home"><span class="brand-mark">✳</span><span>fresh<span class="brand-light">basket</span><small>FRESHNESS AT YOUR DOORSTEP</small></span></a><p class="footer-tagline">Fresh choices. Easy mornings.</p></div>
+      <div><h4>Get in touch</h4><a href="https://wa.me/919598705515" target="_blank" rel="noopener">WhatsApp: +91 95987 05515</a><a href="mailto:sudhirsheat@gmail.com">sudhirsheat@gmail.com</a></div>
+      <div><h4>Delivery information</h4><p>Order: 9:00 AM – 12:00 midnight</p><p>Delivery: 7:30 AM – 8:00 AM</p></div>
+    </div>
+    <div class="container footer-bottom"><span>© <span id="year"></span> Fresh Basket. All rights reserved.</span><span>Made for fresher mornings 🌿</span></div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
